@@ -27,3 +27,32 @@
 @media(max-width:760px){.festive-ornaments{padding:0 2vw}.festive-ornaments span{width:22px;height:108px}.festive-ornaments span:last-child{height:135px}.festive-ornaments svg{width:22px;height:22px}.festive-ornaments span:before{bottom:22px}.festive-greeting{font-size:22px;max-width:23ch}.festive .page-top>span:first-child:after{display:block;margin-top:6px;font-size:8px}.festive-snow:nth-child(even){display:none}}
 @media(prefers-reduced-motion:reduce){.festive-atmosphere *{animation:none!important}.festive-snow{display:none}}
 @media print{.festive-atmosphere{display:none}}
+/* Holiday art direction v2: photographic fir, velvet and glass ornaments. */
+.festive-lights,.festive-ornaments{display:none}
+.festive .holiday-masthead{position:relative;height:330px;justify-content:center;background:#102d32;isolation:isolate;border-bottom:1px solid #d9b77c70;padding:35px 5vw 58px;overflow:hidden}
+.holiday-masthead:before{content:'';position:absolute;inset:-22px -10px -45px;background:url('assets/christmas-garland.webp') center 28% / 100% auto no-repeat;z-index:-1;pointer-events:none}
+.festive .holiday-masthead .brand{flex-direction:column;gap:8px;letter-spacing:0;text-align:center}
+.festive .holiday-masthead .brand img{width:180px;height:180px;border:1px solid #c5a567;box-shadow:0 12px 30px #0004}
+.festive .holiday-masthead .brand span{display:block;font:600 clamp(27px,3vw,39px) 'Cormorant Garamond',serif;color:#f5dfb3}
+.festive .holiday-masthead nav{position:absolute;bottom:15px;left:0;right:0;justify-content:center;gap:35px}
+.festive .holiday-masthead nav>a:first-child{display:block}
+.festive .holiday-masthead nav button{padding:12px 0}
+.festive .holiday-masthead .reserve{padding:9px 18px}
+.festive .cover{height:calc(100svh - 100px);min-height:740px}
+.festive .cover-copy{top:17%}
+.festive .cover-rail{top:65px}
+.holiday-welcome{position:relative;background:#852e35;color:#fff0d0;text-align:center;padding:28px 120px;border-block:1px solid #d9b77c;overflow:hidden}
+.holiday-welcome p{margin:0;font:italic clamp(32px,4vw,58px) 'Cormorant Garamond',serif;line-height:1.1}
+.holiday-welcome>span{display:block;font-size:11px;letter-spacing:2px;margin-top:12px}
+.holiday-section-art{position:absolute;right:0;top:0;width:260px;height:165px;object-fit:cover;object-position:right top;pointer-events:none}
+.festive .world-heading{min-height:190px;padding-right:270px}
+.holiday-category-art{position:absolute;top:-10px;right:-8px;width:150px;height:100px;object-fit:cover;object-position:right top;pointer-events:none;z-index:2}
+.festive .paper-page .page-top{padding-right:110px;min-height:65px}
+.festive .page-top>span:first-child:after{display:none}
+.festive .paper-page{overflow:hidden}
+.holiday-corner{position:absolute;bottom:-18px;width:185px;height:200px;object-fit:cover;object-position:left top;opacity:.95}
+.holiday-corner.left{left:-35px;transform:rotate(180deg)}
+.holiday-corner.right{right:-35px;transform:rotate(180deg) scaleX(-1)}
+.festive-snow{background:#fff7e5}
+@media(min-width:1500px){.holiday-masthead:before{background-size:1400px auto}}
+@media(max-width:760px){.festive .holiday-masthead{height:300px;padding-top:35px;padding-bottom:60px}.holiday-masthead:before{inset:-5px -80px 0;background-size:600px auto;background-position:center top}.festive .holiday-masthead .brand img{width:155px;height:155px}.festive .holiday-masthead .brand span{font-size:30px;display:block}.festive .holiday-masthead nav{gap:23px;font-size:11px;bottom:15px}.festive .holiday-masthead nav>a:first-child{display:block}.holiday-welcome{padding:30px 45px}.holiday-welcome p{font-size:38px}.holiday-welcome>span{font-size:9px;letter-spacing:1px}.holiday-corner{width:110px;height:120px;opacity:.8}.holiday-corner.left{left:-35px}.holiday-corner.right{right:-35px}.festive .world-heading{padding-right:85px;min-height:200px}.holiday-section-art{width:140px;height:125px;right:-16px;top:-5px}.festive .world-heading h2{font-size:43px;position:relative;z-index:1}.holiday-category-art{width:115px;height:82px}.festive .paper-page .page-top{padding-right:85px;min-height:58px}.festive .cover{min-height:780px;height:auto}.festive .cover-copy{top:110px}.festive .cover-rail{top:50px}}
