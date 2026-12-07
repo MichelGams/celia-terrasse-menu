@@ -1,0 +1,29 @@
+/* Célia, festive edition: warm gold, evergreen and burgundy. */
+.festive-atmosphere{position:fixed;inset:0;z-index:10;pointer-events:none;overflow:hidden;contain:strict}
+.festive-lights{position:absolute;left:0;right:0;top:0;height:24px;display:flex;justify-content:space-around;border-top:2px solid #b69a64;background:linear-gradient(#102d3270,transparent)}
+.festive-lights i{width:6px;height:10px;border-radius:3px 3px 5px 5px;background:#ffe5a3;margin-top:calc(3px + 6px * mod(var(--i), 3));box-shadow:0 3px 8px #ffdd9250;animation:festive-glimmer 5s ease-in-out infinite;animation-delay:calc(var(--i) * -.43s)}
+.festive-lights i:nth-child(3n){background:#bd4c49;box-shadow:0 3px 8px #b7313150}
+.festive-ornaments{position:absolute;inset:0;display:flex;justify-content:space-between;padding:0 3vw;color:#d9b77c}
+.festive-ornaments span{width:32px;height:110px;position:relative;display:flex;align-items:end;transform-origin:top;animation:festive-sway 9s ease-in-out infinite alternate}
+.festive-ornaments span:before{content:'';position:absolute;top:0;bottom:30px;left:50%;width:1px;background:#d9b77ca0}
+.festive-ornaments span:last-child{height:155px;animation-delay:-4s}
+.festive-ornaments svg{width:32px;height:32px}
+.festive-snow{position:absolute;top:-12px;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;background:#fff3d4;opacity:0;animation:festive-fall var(--duration) linear infinite;animation-delay:var(--delay)}
+.festive-greeting{font:italic clamp(19px,2vw,28px) 'Cormorant Garamond',serif;color:#f2d7a6;margin:22px 0 14px;max-width:28ch}
+.festive .cover-copy>.eyebrow{color:#f2d7a6;letter-spacing:2px}
+.festive .world-heading{position:relative;border-bottom:1px solid #bb976b70;margin-bottom:32px}
+.festive .world-heading:after{content:'';position:absolute;bottom:-6px;left:50%;width:10px;height:10px;background:#9d363b;transform:rotate(45deg);outline:6px solid var(--paper)}
+.festive .page-top{border-bottom-color:#b48d5b80}
+.festive .page-top>span:first-child:after{content:' / JOYEUSES FÊTES';color:#8c343a;letter-spacing:1px}
+.festive .cinematic .page-top>span:first-child:after,.festive .reversed .page-top>span:first-child:after{color:inherit}
+.festive .chapter-grid button{border-bottom:3px solid #b69a64}
+.festive .last-page{border-top:1px solid #bb976b70}
+.festive .circle-link{border-color:#e1bf81}
+.motion-off .festive-atmosphere *, .festive-hidden .festive-atmosphere *{animation-play-state:paused!important}
+.motion-off .festive-snow{display:none}
+@keyframes festive-fall{0%{transform:translate3d(0,-12px,0);opacity:0}8%{opacity:.45}90%{opacity:.3}100%{transform:translate3d(30px,100vh,0);opacity:0}}
+@keyframes festive-glimmer{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes festive-sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@media(max-width:760px){.festive-ornaments{padding:0 2vw}.festive-ornaments span{width:22px;height:108px}.festive-ornaments span:last-child{height:135px}.festive-ornaments svg{width:22px;height:22px}.festive-ornaments span:before{bottom:22px}.festive-greeting{font-size:22px;max-width:23ch}.festive .page-top>span:first-child:after{display:block;margin-top:6px;font-size:8px}.festive-snow:nth-child(even){display:none}}
+@media(prefers-reduced-motion:reduce){.festive-atmosphere *{animation:none!important}.festive-snow{display:none}}
+@media print{.festive-atmosphere{display:none}}
