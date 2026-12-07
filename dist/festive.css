@@ -56,3 +56,47 @@
 .festive-snow{background:#fff7e5}
 @media(min-width:1500px){.holiday-masthead:before{background-size:1400px auto}}
 @media(max-width:760px){.festive .holiday-masthead{height:300px;padding-top:35px;padding-bottom:60px}.holiday-masthead:before{inset:-5px -80px 0;background-size:600px auto;background-position:center top}.festive .holiday-masthead .brand img{width:155px;height:155px}.festive .holiday-masthead .brand span{font-size:30px;display:block}.festive .holiday-masthead nav{gap:23px;font-size:11px;bottom:15px}.festive .holiday-masthead nav>a:first-child{display:block}.holiday-welcome{padding:30px 45px}.holiday-welcome p{font-size:38px}.holiday-welcome>span{font-size:9px;letter-spacing:1px}.holiday-corner{width:110px;height:120px;opacity:.8}.holiday-corner.left{left:-35px}.holiday-corner.right{right:-35px}.festive .world-heading{padding-right:85px;min-height:200px}.holiday-section-art{width:140px;height:125px;right:-16px;top:-5px}.festive .world-heading h2{font-size:43px;position:relative;z-index:1}.holiday-category-art{width:115px;height:82px}.festive .paper-page .page-top{padding-right:85px;min-height:58px}.festive .cover{min-height:780px;height:auto}.festive .cover-copy{top:110px}.festive .cover-rail{top:50px}}
+
+/* Menu pages: a generous holiday composition, never a miniature frame. */
+.festive .world-heading.holiday-world-banner{margin:65px 0 38px;padding:55px 48px;min-height:310px;overflow:hidden;isolation:isolate;background:#482020;color:#fff3d4;border:0;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.festive .world-heading.holiday-world-banner:after{inset:0;width:auto;height:auto;transform:none;outline:none;background:linear-gradient(90deg,#32151be8 0%,#32151b9c 35%,transparent 72%);z-index:-1}
+.holiday-world-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 54%;z-index:-2}
+.festive .holiday-world-banner>h2{font-size:clamp(48px,5.5vw,86px);max-width:50%;margin:0;line-height:.96;color:#fff3d4}
+.festive .holiday-world-banner>.eyebrow{display:none}
+.festive .holiday-world-banner>p:last-child{max-width:34ch;opacity:1;color:#f6dfb4;line-height:1.7;margin:0}
+.festive .world-heading.holiday-emerald:after{background:linear-gradient(90deg,#072b28f2 0%,#072b2899 35%,transparent 72%)}
+.festive .paper-page{padding-top:0;background:#fbf4e5}
+.festive .paper-page .page-top{padding:22px 0 16px;min-height:0;border-bottom:0;color:inherit}
+.holiday-menu-heading{position:relative;min-height:195px;margin:0 -40px 15px;padding:30px 35px;display:flex;align-items:center;isolation:isolate;overflow:hidden;background:#70282f;color:#fff1ce;border-block:1px solid #d9b77c}
+.festive .holiday-menu-heading h3{position:relative;z-index:1;font-size:clamp(36px,3.7vw,58px);line-height:1.02;width:56%;margin:0;text-wrap:balance;color:#fff1ce}
+.holiday-gift-arrangement{position:absolute;right:-10px;bottom:-12px;width:48%;height:200px;object-fit:contain;object-position:right bottom;z-index:0;pointer-events:none}
+.festive .reversed .paper-page{background:#113e3b;color:#fbf4e5}
+.festive .reversed .holiday-menu-heading{background:#0c2d2b}
+.festive .cinematic .paper-page{background:#071e22d9;color:#fbf4e5;padding-top:0}
+.festive .cinematic .holiday-menu-heading{background:#70282fe6}
+.holiday-ribbon{display:flex;align-items:center;justify-content:center;gap:22px;margin:28px -40px 0;padding:15px 25px;background:#70282f;color:#f7d9a1;font:italic 28px 'Cormorant Garamond',serif;border-block:1px solid #d9b77c}
+.holiday-ribbon svg{width:18px;height:18px;flex:none}
+.festive .holiday-welcome{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:260px;padding:45px 36% 45px 8vw;text-align:left;background:#70282f}
+.holiday-welcome-gifts{position:absolute;right:4vw;bottom:-22px;width:32%;height:280px;object-fit:contain;pointer-events:none}
+.festive .holiday-welcome>p{font-size:clamp(42px,5vw,76px)}
+.festive .holiday-welcome>span{line-height:1.7}
+.festive .reader{background:#e8ddc8}
+@media(max-width:760px){
+ .festive .world-heading.holiday-world-banner{margin:42px -4.35vw 28px;padding:30px 24px 240px;min-height:410px;justify-content:flex-start;gap:16px}
+ .holiday-world-image{object-position:65% bottom}
+ .festive .world-heading.holiday-world-banner:after{background:linear-gradient(180deg,#32151bf2 0%,#32151bb0 32%,transparent 75%)}
+ .festive .world-heading.holiday-emerald:after{background:linear-gradient(180deg,#072b28f2 0%,#072b28ad 32%,transparent 75%)}
+ .festive .holiday-world-banner>h2{font-size:51px;max-width:100%;line-height:1}
+ .festive .holiday-world-banner>p:last-child{font-size:11px;max-width:29ch}
+ .holiday-menu-heading{min-height:170px;margin:0 -24px 15px;padding:24px 20px}
+ .festive .holiday-menu-heading h3{font-size:35px;width:58%}
+ .holiday-gift-arrangement{width:46%;height:150px;right:-4px;bottom:-3px}
+ .festive .paper-page .page-top{padding:18px 0 14px;min-height:0}
+ .holiday-ribbon{margin:24px -24px 0;padding:13px 16px;font-size:25px;gap:18px}
+ .festive .cinematic .paper-page{padding-top:200px;background:linear-gradient(180deg,transparent,#071e22ed 210px)}
+ .festive .cinematic .holiday-menu-heading{margin-top:15px}
+ .festive .holiday-welcome{min-height:350px;padding:30px 24px 185px;align-items:center;text-align:center}
+ .festive .holiday-welcome>p{font-size:43px}
+ .holiday-welcome-gifts{width:250px;height:200px;right:calc(50% - 125px);bottom:-15px}
+ .festive .holiday-welcome>span{font-size:9px;max-width:32ch}
+}
