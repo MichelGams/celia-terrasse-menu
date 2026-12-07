@@ -100,3 +100,26 @@
  .holiday-welcome-gifts{width:250px;height:200px;right:calc(50% - 125px);bottom:-15px}
  .festive .holiday-welcome>span{font-size:9px;max-width:32ch}
 }
+/* Phone reading pass: decoration has its own space, prices never compete. */
+@media(max-width:760px){
+ .festive .holiday-menu-heading{display:block;min-height:230px;padding:24px 20px 135px}
+ .festive .holiday-menu-heading h3{width:100%;font-size:36px;overflow-wrap:anywhere;line-height:1.08}
+ .festive .holiday-gift-arrangement{width:225px;max-width:78%;height:125px;right:8px;bottom:0}
+ .festive .item-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:14px;row-gap:7px}
+ .festive .item-row h4{font-size:24px;line-height:1.15;min-width:0;overflow-wrap:anywhere}
+ .festive .item-price{font-size:15px;max-width:none;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.5}
+ .festive .item-price.multiple-prices{grid-column:1/-1;text-align:left;white-space:pre-line;font-size:14px;color:inherit}
+ .festive .item-desc{font-size:14px;line-height:1.65;opacity:.92;margin-top:9px}
+ .festive .back-top{display:none}
+ .festive .menu-item{padding:20px 0}
+ .festive .sticky-universes a{min-height:46px;display:flex;align-items:center;justify-content:center;padding:12px 8px;font-size:11px}
+ .festive .page-footer{flex-wrap:wrap;gap:15px;line-height:1.6}
+ .festive .page-footer a{padding-block:10px;font-size:11px}
+}
+@media(max-width:350px){
+ .festive .sticky-universes a{font-size:10px;padding:12px 6px}
+ .festive .holiday-menu-heading h3{font-size:32px}
+ .festive .item-row{column-gap:10px}
+ .festive .item-row h4{font-size:23px}
+}
+@media(max-width:350px){.festive .holiday-menu-heading h3{font-size:28px;letter-spacing:-.02em;overflow-wrap:normal;hyphens:auto}}

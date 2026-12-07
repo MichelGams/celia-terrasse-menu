@@ -24,3 +24,11 @@
    el.querySelector('.page-footer').before(ribbon);
  });
 })();
+/* Separate tariff options visually without changing their amounts. */
+(() => {
+ const format=()=>document.querySelectorAll('.item-price').forEach(el=>{
+  if(el.textContent.includes(' · ')){el.classList.add('multiple-prices');el.textContent=el.textContent.split(' · ').join('\n');}
+ });
+ format();
+ new MutationObserver(format).observe(document.getElementById('catalog-content'),{childList:true,subtree:true});
+})();
